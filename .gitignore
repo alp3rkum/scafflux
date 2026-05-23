@@ -1,0 +1,7 @@
+__pycahce__
+build
+dist
+files/php/**
+files/util/**
+compile.bat
+scafflux.spec
